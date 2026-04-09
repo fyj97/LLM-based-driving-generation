@@ -45,7 +45,7 @@ To run a Scenic scenario with Carla simulation, use the following command:
 scenic <scenario_file> --model scenic.simulators.carla.model --simulate
 ```
 
-### Example: Running Carla Challenge 1
+### Example:
 
 ```bash
 cd Scenic_Files
